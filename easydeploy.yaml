@@ -1,0 +1,11 @@
+# Static site (React / Vite) deployed via EasyDeploy
+type: static
+team: org-product
+subdomain: pulsepro-signup
+build_command: npm install && npm run build
+output_dir: dist
+
+owner:
+  name: Dave Suzuki
+  github: davesuzuki-hiya
+  email: dave.suzuki@hiya.com
